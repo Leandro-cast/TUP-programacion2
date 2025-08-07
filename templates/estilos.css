@@ -1,0 +1,52 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+:root{
+    background-color:  rgb(32, 32, 32);
+    p,h2 {
+        color:white
+    }
+}
+
+body {
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(59, 59, 59);
+}
+
+header{
+    background-color: rgb(49, 48, 48);
+    text-align: center;
+
+}
+.logo {
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    float: left;
+    border-radius: 50%;
+}
+
+a {
+    color: white;
+    margin: 0px 20px;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    background-image: url(./multimedia/f608x342-292767_322490_5050.webp);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size:40%;
+    color: transparent;
+    background-clip: text;
+}
+
+#fondo {
+    background-image: url(./multimedia/png-transparent-utn-hd-logo-thumbnail.png);
+    margin: 0px; padding: 0px;
+}
